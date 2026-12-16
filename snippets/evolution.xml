@@ -132,6 +132,7 @@
 
   <!-- Sepolicy -->
   <project path="device/lineage/sepolicy" name="device_evolution_sepolicy" remote="evo" />
+  <project path="device/qcom/sepolicy_vndr/sm8850" name="device_qcom_sepolicy_vndr" groups="qcom,kaanapali-vendor" remote="evo" revision="cnb-caf-sm8850" />
 
   <!-- System -->
   <project path="system/core" name="system_core" groups="pdk" remote="evo" />
