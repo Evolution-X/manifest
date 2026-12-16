@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+
+  <remote  name="evo"
+           fetch="https://github.com/Evolution-X"
+           sync-c="true"
+           sync-j="4"
+           revision="refs/heads/cnb-q2" />
+
+  <remote  name="atelier"
+           fetch="https://github.com/Atelier-AOSP"
+           sync-c="true"
+           sync-j="4"
+           revision="refs/heads/cp4a" />
+
+  <remote  name="evo-devices"
+           fetch="https://github.com/Evolution-X-Devices"
+           sync-c="true"
+           sync-j="4"
+           revision="refs/heads/cnb" />
+
+  <remote  name="evo-devices-bka"
+           fetch="https://github.com/Evolution-X-Devices"
+           sync-c="true"
+           sync-j="4"
+           revision="refs/heads/bka" />
+
+  <remote  name="evo-tensor"
+           fetch="https://git.evolution-x.org/Evolution-X-Tensor"
+           sync-c="true"
+           sync-j="4"
+           revision="refs/heads/cnb" />
+
+  <remote  name="evo-gt"
+           sync-c="true"
+           sync-j="4"
+           fetch="https://gitea.com/Evolution-X"
+           revision="refs/heads/cnb" />
+
+  <remote  name="github-non-los"
+           sync-c="true"
+           sync-j="4"
+           fetch="https://github.com" />
+
+  <remote  name="gitlab"
+           sync-c="true"
+           sync-j="4"
+           fetch="https://gitlab.com" />
+
+  <!-- Art -->
+  <project path="art" name="art" groups="pdk" remote="evo" />
+
+  <!-- Bionic -->
+  <project path="bionic" name="bionic" groups="pdk" remote="evo" />
+
+  <!-- Bootable -->
+  <project path="bootable/recovery" name="bootable_recovery" groups="pdk" remote="evo" />
+
+  <!-- Build -->
+  <project path="build/make" name="build" groups="pdk,sysui-studio" remote="evo" >
+    <linkfile src="CleanSpec.mk" dest="build/CleanSpec.mk" />
+    <linkfile src="buildspec.mk.default" dest="build/buildspec.mk.default" />
+    <linkfile src="core" dest="build/core" />
+    <linkfile src="envsetup.sh" dest="build/envsetup.sh" />
+    <linkfile src="target" dest="build/target" />
+    <linkfile src="tools" dest="build/tools" />
+  </project>
+  <project path="build/soong" name="build_soong" groups="pdk,tradefed" remote="evo" />
+
+  <!-- External -->
+  <project path="external/FadingEdgeLayout" name="external_FadingEdgeLayout" remote="evo" />
+  <project path="external/bouncycastle" name="external_bouncycastle" remote="evo" />
+  <project path="external/piex" name="external_piex" groups="pdk" remote="evo" />
+  <project path="external/rust/crates/openssl" name="external_rust_crates_openssl" groups="pdk" remote="evo" />
+  <project path="external/zstd" name="external_zstd" remote="evo" />
+
+  <!-- Frameworks -->
+  <project path="frameworks/av" name="frameworks_av" groups="pdk,sysui-studio" remote="evo" />
+  <project path="frameworks/base" name="frameworks_base" groups="pdk-cw-fs,pdk-fs,sysui-studio" remote="evo" />
+  <project path="frameworks/libs/systemui" name="frameworks_libs_systemui" groups="pdk-cw-fs,pdk-fs,sysui-studio" remote="evo" />
+  <project path="frameworks/native" name="frameworks_native" groups="pdk" remote="evo" />
+  <project path="frameworks/opt/net/wifi" name="frameworks_opt_net_wifi" groups="pdk,sysui-studio" remote="evo" />
+  <project path="frameworks/opt/telephony" name="frameworks_opt_telephony" groups="pdk,sysui-studio" remote="evo" />
+
+  <!-- Hardware -->
+  <project path="hardware/google/pixel" name="hardware_google_pixel" groups="generic_fs,pixel,pdk-gs-arm,pdk-gs-imgtec,pdk-desktop" remote="evo" />
+  <project path="hardware/interfaces" name="hardware_interfaces" groups="pdk,sysui-studio" remote="evo" />
+  <project path="hardware/lineage/compat" name="hardware_lineage_compat" remote="evo" />
+  <project path="hardware/qcom-caf/sm8150/display" name="hardware_qcom_display" groups="qcom" remote="evo" revision="cnb-caf-sm8150" />
+  <project path="hardware/qcom-caf/sm8450-6.6/audio/pal" name="vendor_qcom_opensource_arpal-lx" groups="qcom,waipio-6.6-vendor" remote="evo" revision="cnb-q2-caf-sm8450-6.6" />
+  <project path="hardware/qcom-caf/sm8450-6.6/audio/primary-hal" name="hardware_qcom_audio-ar" groups="qcom,waipio-6.6-vendor" remote="evo" revision="cnb-q2-caf-sm8450-6.6" />
+  <project path="hardware/qcom-caf/sm8450-6.6/display/hal" name="hardware_qcom_display" groups="qcom" remote="evo" revision="cnb-q2-caf-sm8450-6.6" />
+  <project path="hardware/qcom-caf/thermal" name="hardware_qcom_thermal" groups="qcom,kaanapali-vendor" remote="evo" />
+
+  <!-- Infrastructure -->
+  <project path="evolution/OTA" name="OTA" remote="evo" revision="cnb" />
+  <project path="evolution/OTA-VANILLA" name="OTA" remote="evo" revision="cnb-vanilla" />
+  <project path="evolution/manifest" name="manifest" remote="evo" />
+
+  <!-- Kernel -->
+  <project path="kernel/configs" name="kernel_configs" groups="vts,pdk" remote="evo" />
+
+  <!-- LineageOS additions -->
+  <project path="lineage-sdk" name="lineage-sdk" remote="evo" />
+
+  <!-- Packages -->
+  <project path="packages/apps/BtHelper" name="TheParasiteProject/packages_apps_BtHelper" revision="main" remote="github-non-los" />
+  <project path="packages/apps/ColumbusService" name="packages_apps_ColumbusService" remote="evo" />
+  <project path="packages/apps/EvoEgg" name="packages_apps_EvoEgg" remote="evo" />
+  <project path="packages/apps/Evolver" name="packages_apps_Evolver" remote="evo" />
+  <project path="packages/apps/FaceUnlock" name="packages_apps_FaceUnlock" remote="evo" />
+  <project path="packages/apps/GameSpace" name="packages_apps_GameSpace" remote="evo" />
+  <project path="packages/apps/Launcher3" name="packages_apps_Launcher3" groups="pdk-fs,sysui-studio,pdk-cw-tvc" remote="evo" />
+  <project path="packages/apps/LineageParts" name="packages_apps_LineageParts" remote="evo" />
+  <project path="packages/apps/LMOFreeform" name="packages_apps_LMOFreeform" remote="evo" />
+  <project path="packages/apps/OmniStyle" name="packages_apps_OmniStyle" remote="evo" />
+  <project path="packages/apps/Sandbox" name="packages_apps_Sandbox" remote="evo" />
+  <project path="packages/apps/Settings" name="packages_apps_Settings" groups="pdk-fs,pdk-cw-tvc,sysui-studio" remote="evo" />
+  <project path="packages/apps/SettingsIntelligence" name="packages_apps_SettingsIntelligence" groups="pdk-fs" remote="evo" />
+  <project path="packages/apps/SetupWizard" name="packages_apps_SetupWizard" remote="evo" />
+  <project path="packages/apps/Stk" name="packages_apps_Stk" groups="apps_stk,pdk-fs" remote="evo" />
+  <project path="packages/apps/SystemUIClocks" name="packages_apps_SystemUIClocks" remote="evo" />
+  <project path="packages/apps/ThemeStore" name="packages_apps_ThemeStore" remote="evo" />
+  <project path="packages/apps/Updater" name="packages_apps_Updater" remote="evo" />
+  <project path="packages/apps/WallpaperPicker2" name="packages_apps_WallpaperPicker2" groups="pdk-fs,sysui-studio" remote="evo" />
+  <project path="packages/modules/Bluetooth" name="packages_modules_Bluetooth" groups="pdk" remote="evo" />
+  <project path="packages/modules/Connectivity" name="packages_modules_Connectivity" groups="pdk-cw-fs,pdk-fs" remote="evo" />
+  <project path="packages/modules/Permission" name="packages_modules_Permission" groups="pdk-cw-fs,pdk-fs" remote="evo" />
+  <project path="packages/modules/Wifi" name="packages_modules_Wifi" groups="pdk-cw-fs,pdk-fs,sysui-studio" remote="evo" />
+  <project path="packages/modules/common" name="packages_modules_common" groups="pdk-cw-fs,pdk-fs" remote="evo" />
+  <project path="packages/providers/MediaProvider" name="packages_providers_MediaProvider" groups="pdk-cw-fs,pdk-fs" remote="evo" />
+  <project path="packages/providers/TelephonyProvider" name="packages_providers_TelephonyProvider" groups="pdk-cw-fs,pdk-fs" remote="evo" />
+  <project path="packages/resources/apps" name="crdroidandroid/android_packages_resources_apps" revision="17.0" remote="github-non-los" />
+  <project path="packages/services/OmniJaws" name="packages_services_OmniJaws" remote="evo" />
+  <project path="packages/services/Telecomm" name="packages_services_Telecomm" groups="pdk-cw-fs,pdk-fs" remote="evo" />
+  <project path="packages/services/Telephony" name="packages_services_Telephony" groups="pdk-cw-fs,pdk-fs" remote="evo" />
+
+  <!-- Sepolicy -->
+  <project path="device/lineage/sepolicy" name="device_evolution_sepolicy" remote="evo" />
+  <project path="device/qcom/sepolicy_vndr/sm8850" name="device_qcom_sepolicy_vndr" groups="qcom,kaanapali-vendor" remote="evo" revision="cnb-caf-sm8850" />
+
+  <!-- System -->
+  <project path="system/bpf" name="system_bpf" groups="pdk" remote="evo" />
+  <project path="system/core" name="system_core" groups="pdk" remote="evo" />
+  <project path="system/fs/fs_mgr" name="system_fs_fs_mgr" groups="pdk" remote="evo" />
+  <project path="system/libhwbinder" name="system_libhwbinder" groups="pdk" remote="evo" />
+  <project path="system/media" name="system_media" groups="pdk" remote="evo" />
+  <project path="system/memory/libmeminfo" name="system_memory_libmeminfo" groups="pdk" remote="evo" />
+  <project path="system/netd" name="system_netd" groups="pdk" remote="evo" />
+  <project path="system/security" name="system_security" groups="pdk" remote="evo" />
+  <project path="system/sepolicy" name="system_sepolicy" groups="pdk" remote="evo" />
+  <project path="system/update_engine" name="system_update_engine" groups="pdk" remote="evo" />
+  <project path="system/vold" name="system_vold" groups="pdk" remote="evo" />
+
+  <!-- Vendor -->
+  <project path="vendor/extras" name="vendor_extras" remote="evo" />
+  <project path="vendor/gms" name="vendor_gms" remote="evo" clone-depth="1" />
+  <project path="vendor/gms-mosey" name="vendor_gms-mosey" remote="evo" />
+  <project path="vendor/google/interfaces" name="vendor_google_interfaces" remote="atelier" />
+  <project path="vendor/google/libraries" name="vendor_google_libraries" remote="atelier" />
+  <project path="vendor/lineage" name="vendor_evolution" remote="evo" />
+  <project path="vendor/pixel-style" name="vendor_pixel-style" remote="evo" />
+  <project path="vendor/themes" name="vendor_themes" remote="evo" />
+  <project path="vendor/unbundled_google/libraries" name="vendor_unbundled_google_libraries" remote="atelier" />
+  <project path="vendor/unbundled_google/libs/AndroidNextEffects" name="vendor_unbundled_google_libs_AndroidNextEffects" remote="atelier" />
+  <project path="vendor/unbundled_google/packages/SettingsGoogle" name="vendor_packages_SettingsGoogle" remote="evo" />
+  <project path="vendor/unbundled_google/packages/SystemUIGoogle" name="vendor_packages_SystemUIGoogle" remote="evo" />
+</manifest>
