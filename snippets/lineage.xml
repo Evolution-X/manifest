@@ -29,7 +29,7 @@
   <project path="packages/apps/AudioFX" name="LineageOS/android_packages_apps_AudioFX" revision="lineage-24.0" />
   <project path="packages/apps/Backgrounds" name="LineageOS/android_packages_apps_Backgrounds" revision="lineage-24.0" />
   <project path="packages/apps/Camelot" name="LineageOS/android_packages_apps_Camelot" revision="lineage-24.0" />
-  <project path="packages/apps/Canvas" name="LineageOS/android_packages_apps_Canvas" revision="lineage-24.0" />
+  <project path="packages/apps/Canvas" name="LineageOS/android_packages_apps_Canvas" revision="refs/changes/18/520518/1" />
   <project path="packages/apps/Catapult" name="LineageOS/android_packages_apps_Catapult" revision="lineage-24.0" />
   <project path="packages/apps/DeskClock" name="LineageOS/android_packages_apps_DeskClock" groups="pdk-fs" revision="lineage-24.0" />
   <project path="packages/apps/Etar" name="LineageOS/android_packages_apps_Etar" revision="lineage-24.0" />
@@ -46,7 +46,7 @@
   <project path="packages/apps/Seedvault" name="LineageOS/android_packages_apps_Seedvault" revision="refs/changes/65/518665/1" />
   <project path="packages/apps/SimpleSettingsConfig" name="LineageOS/android_packages_apps_SimpleSettingsConfig" revision="lineage-24.0" />
   <project path="packages/apps/Twelve" name="LineageOS/android_packages_apps_Twelve" revision="refs/changes/66/518666/1" />
-  <project path="packages/resources/devicesettings" name="LineageOS/android_packages_resources_devicesettings" revision="lineage-24.0" />
+  <project path="packages/resources/devicesettings" name="LineageOS/android_packages_resources_devicesettings" revision="refs/changes/12/520512/1" />
   <project path="prebuilts/extract-tools" name="LineageOS/android_prebuilts_extract-tools" clone-depth="1" revision="lineage-24.0" />
   <project path="tools/extract-utils" name="LineageOS/android_tools_extract-utils" revision="lineage-24.0" />
   <project path="vendor/apn" name="LineageOS/android_vendor_apn" revision="main" />

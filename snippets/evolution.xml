@@ -179,7 +179,7 @@
   <project path="packages/providers/DownloadProvider" name="packages_providers_DownloadProvider" groups="pdk-cw-fs,pdk-fs" remote="evo" />
   <project path="packages/providers/MediaProvider" name="packages_providers_MediaProvider" groups="pdk-cw-fs,pdk-fs" remote="evo" />
   <project path="packages/providers/TelephonyProvider" name="packages_providers_TelephonyProvider" groups="pdk-cw-fs,pdk-fs" remote="evo" />
-  <project path="packages/resources/apps" name="crdroidandroid/android_packages_resources_apps" revision="17.0" remote="github-non-los" />
+  <project path="packages/resources/apps" name="packages_resources_apps" remote="evo" />
   <project path="packages/screensavers/PhotoTable" name="packages_screensavers_PhotoTable" groups="pdk-fs" remote="evo" />
   <project path="packages/services/Car" name="packages_services_Car" groups="pdk-cw-fs,pdk-fs" remote="evo" />
   <project path="packages/services/DeviceAsWebcam" name="packages_services_DeviceAsWebcam" groups="pdk-cw-fs,pdk-fs" remote="evo" />
