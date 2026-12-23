@@ -54,6 +54,7 @@
   <project path="bionic" name="bionic" groups="pdk" remote="evo" />
 
   <!-- Bootable -->
+  <project path="bootable/deprecated-ota" name="bootable_deprecated-ota" groups="pdk-cw,pdk-arsp-ag-sot,pdk-arsp-common" remote="evo" />
   <project path="bootable/recovery" name="bootable_recovery" groups="pdk" remote="evo" />
 
   <!-- Build -->
@@ -67,11 +68,31 @@
   </project>
   <project path="build/soong" name="build_soong" groups="pdk,tradefed" remote="evo" />
 
+  <!-- Development -->
+  <project path="development" name="development" groups="developers,pdk-cw-fs,pdk-fs,sysui-studio" remote="evo" />
+
+  <!-- Device -->
+  <project path="device/generic/car" name="device_generic_car" groups="pdk" remote="evo" />
+  <project path="device/generic/goldfish" name="device_generic_goldfish" groups="pdk" remote="evo" />
+  <project path="device/google/atv" name="device_google_atv" groups="device,broadcom_pdk,generic_fs,pdk" remote="evo" />
+  <project path="device/google_car" name="device_google_car" groups="device,pdk" remote="evo" />
+
   <!-- External -->
   <project path="external/FadingEdgeLayout" name="external_FadingEdgeLayout" remote="evo" />
+  <project path="external/avb" name="external_avb" groups="pdk" remote="evo" />
   <project path="external/bouncycastle" name="external_bouncycastle" remote="evo" />
+  <project path="external/conscrypt" name="external_conscrypt" groups="pdk" remote="evo" />
+  <project path="external/dng_sdk" name="external_dng_sdk" groups="pdk" remote="evo" />
+  <project path="external/e2fsprogs" name="external_e2fsprogs" groups="pdk" remote="evo" />
+  <project path="external/gptfdisk" name="external_gptfdisk" groups="pdk" remote="evo" />
+  <project path="external/libjxl" name="external_libjxl" groups="pdk" remote="evo" />
+  <project path="external/mksh" name="external_mksh" groups="pdk" remote="evo" />
   <project path="external/piex" name="external_piex" groups="pdk" remote="evo" />
   <project path="external/rust/crates/openssl" name="external_rust_crates_openssl" groups="pdk" remote="evo" />
+  <project path="external/setupcompat" name="external_setupcompat" groups="pdk,sysui-studio" remote="evo" />
+  <project path="external/tinyalsa" name="external_tinyalsa" groups="pdk" remote="evo" />
+  <project path="external/tinycompress" name="external_tinycompress" groups="pdk" remote="evo" />
+  <project path="external/wpa_supplicant_8" name="external_wpa_supplicant_8" groups="pdk" remote="evo" />
   <project path="external/zstd" name="external_zstd" remote="evo" />
 
   <!-- Frameworks -->
@@ -79,18 +100,25 @@
   <project path="frameworks/base" name="frameworks_base" groups="pdk-cw-fs,pdk-fs,sysui-studio" remote="evo" />
   <project path="frameworks/libs/systemui" name="frameworks_libs_systemui" groups="pdk-cw-fs,pdk-fs,sysui-studio" remote="evo" />
   <project path="frameworks/native" name="frameworks_native" groups="pdk" remote="evo" />
+  <project path="frameworks/opt/car/services" name="frameworks_opt_car_services" groups="pdk-cw-fs,pdk-fs" remote="evo" />
   <project path="frameworks/opt/net/wifi" name="frameworks_opt_net_wifi" groups="pdk,sysui-studio" remote="evo" />
   <project path="frameworks/opt/telephony" name="frameworks_opt_telephony" groups="pdk,sysui-studio" remote="evo" />
 
   <!-- Hardware -->
+  <project path="hardware/broadcom/wlan" name="hardware_broadcom_wlan" groups="pdk,broadcom_wlan" remote="evo" />
+  <project path="hardware/google/camera" name="hardware_google_camera" groups="pdk" remote="evo" />
   <project path="hardware/google/pixel" name="hardware_google_pixel" groups="generic_fs,pixel,pdk-gs-arm,pdk-gs-imgtec,pdk-desktop" remote="evo" />
   <project path="hardware/interfaces" name="hardware_interfaces" groups="pdk,sysui-studio" remote="evo" />
+  <project path="hardware/libhardware" name="hardware_libhardware" groups="pdk" remote="evo" />
   <project path="hardware/lineage/compat" name="hardware_lineage_compat" remote="evo" />
+  <project path="hardware/lineage/wfd" name="hardware_lineage_wfd" remote="evo" />
+  <project path="hardware/nxp/nfc" name="hardware_nxp_nfc" groups="pdk" remote="evo" />
   <project path="hardware/qcom-caf/sm8150/display" name="hardware_qcom_display" groups="qcom" remote="evo" revision="cnb-caf-sm8150" />
   <project path="hardware/qcom-caf/sm8450-6.6/audio/pal" name="vendor_qcom_opensource_arpal-lx" groups="qcom,waipio-6.6-vendor" remote="evo" revision="cnb-q2-caf-sm8450-6.6" />
   <project path="hardware/qcom-caf/sm8450-6.6/audio/primary-hal" name="hardware_qcom_audio-ar" groups="qcom,waipio-6.6-vendor" remote="evo" revision="cnb-q2-caf-sm8450-6.6" />
   <project path="hardware/qcom-caf/sm8450-6.6/display/hal" name="hardware_qcom_display" groups="qcom" remote="evo" revision="cnb-q2-caf-sm8450-6.6" />
   <project path="hardware/qcom-caf/thermal" name="hardware_qcom_thermal" groups="qcom,kaanapali-vendor" remote="evo" />
+  <project path="hardware/st/nfc" name="hardware_st_nfc" groups="pdk" remote="evo" />
 
   <!-- Infrastructure -->
   <project path="evolution/OTA" name="OTA" remote="evo" revision="cnb" />
@@ -105,7 +133,13 @@
 
   <!-- Packages -->
   <project path="packages/apps/BtHelper" name="TheParasiteProject/packages_apps_BtHelper" revision="main" remote="github-non-los" />
+  <project path="packages/apps/Car/Settings" name="packages_apps_Car_Settings" groups="pdk-fs,pdk-cw-tvc" remote="evo" />
+  <project path="packages/apps/Car/SystemUI" name="packages_apps_Car_SystemUI" groups="pdk-fs,pdk-cw-tvc" remote="evo" />
+  <project path="packages/apps/CellBroadcastReceiver" name="packages_apps_CellBroadcastReceiver" groups="pdk-cw-fs,pdk-fs" remote="evo" />
   <project path="packages/apps/ColumbusService" name="packages_apps_ColumbusService" remote="evo" />
+  <project path="packages/apps/Contacts" name="packages_apps_Contacts" groups="pdk-fs" remote="evo" />
+  <project path="packages/apps/DocumentsUI" name="packages_apps_DocumentsUI" groups="pdk-cw-fs,pdk-fs" remote="evo" />
+  <project path="packages/apps/EmergencyInfo" name="packages_apps_EmergencyInfo" groups="pdk-fs" remote="evo" />
   <project path="packages/apps/EvoEgg" name="packages_apps_EvoEgg" remote="evo" />
   <project path="packages/apps/Evolver" name="packages_apps_Evolver" remote="evo" />
   <project path="packages/apps/FaceUnlock" name="packages_apps_FaceUnlock" remote="evo" />
@@ -113,6 +147,7 @@
   <project path="packages/apps/Launcher3" name="packages_apps_Launcher3" groups="pdk-fs,sysui-studio,pdk-cw-tvc" remote="evo" />
   <project path="packages/apps/LineageParts" name="packages_apps_LineageParts" remote="evo" />
   <project path="packages/apps/LMOFreeform" name="packages_apps_LMOFreeform" remote="evo" />
+  <project path="packages/apps/Messaging" name="packages_apps_Messaging" groups="pdk-fs" remote="evo" />
   <project path="packages/apps/OmniStyle" name="packages_apps_OmniStyle" remote="evo" />
   <project path="packages/apps/Sandbox" name="packages_apps_Sandbox" remote="evo" />
   <project path="packages/apps/Settings" name="packages_apps_Settings" groups="pdk-fs,pdk-cw-tvc,sysui-studio" remote="evo" />
@@ -120,20 +155,39 @@
   <project path="packages/apps/SetupWizard" name="packages_apps_SetupWizard" remote="evo" />
   <project path="packages/apps/Stk" name="packages_apps_Stk" groups="apps_stk,pdk-fs" remote="evo" />
   <project path="packages/apps/SystemUIClocks" name="packages_apps_SystemUIClocks" remote="evo" />
+  <project path="packages/apps/Tag" name="packages_apps_Tag" groups="pdk-fs" remote="evo" />
+  <project path="packages/apps/ThemePicker" name="packages_apps_ThemePicker" groups="pdk-fs,sysui-studio" remote="evo" />
   <project path="packages/apps/ThemeStore" name="packages_apps_ThemeStore" remote="evo" />
+  <project path="packages/apps/TvSettings" name="packages_apps_TvSettings" groups="pdk-fs,pdk-cw-tvc" remote="evo" />
+  <project path="packages/apps/TvSystemUI" name="packages_apps_TvSystemUI" groups="pdk-fs" remote="evo" />
   <project path="packages/apps/Updater" name="packages_apps_Updater" remote="evo" />
   <project path="packages/apps/WallpaperPicker2" name="packages_apps_WallpaperPicker2" groups="pdk-fs,sysui-studio" remote="evo" />
+  <project path="packages/inputmethods/LatinIME" name="packages_inputmethods_LatinIME" groups="pdk-fs" remote="evo" />
+  <project path="packages/modules/adb" name="packages_modules_adb" groups="pdk" remote="evo" />
   <project path="packages/modules/Bluetooth" name="packages_modules_Bluetooth" groups="pdk" remote="evo" />
   <project path="packages/modules/Connectivity" name="packages_modules_Connectivity" groups="pdk-cw-fs,pdk-fs" remote="evo" />
+  <project path="packages/modules/ImsMedia" name="packages_modules_ImsMedia" groups="pdk" remote="evo" />
+  <project path="packages/modules/ImsStack" name="packages_modules_ImsStack" groups="pdk" remote="evo" />
+  <project path="packages/modules/Nfc" name="packages_modules_Nfc" groups="pdk-cw-fs,pdk-fs" remote="evo" />
   <project path="packages/modules/Permission" name="packages_modules_Permission" groups="pdk-cw-fs,pdk-fs" remote="evo" />
   <project path="packages/modules/Wifi" name="packages_modules_Wifi" groups="pdk-cw-fs,pdk-fs,sysui-studio" remote="evo" />
   <project path="packages/modules/common" name="packages_modules_common" groups="pdk-cw-fs,pdk-fs" remote="evo" />
+  <project path="packages/providers/BlockedNumberProvider" name="packages_providers_BlockedNumberProvider" groups="pdk-fs" remote="evo" />
+  <project path="packages/providers/CalendarProvider" name="packages_providers_CalendarProvider" groups="pdk-cw-fs,pdk-fs" remote="evo" />
+  <project path="packages/providers/CallLogProvider" name="packages_providers_CallLogProvider" groups="pdk-fs" remote="evo" />
+  <project path="packages/providers/ContactsProvider" name="packages_providers_ContactsProvider" groups="pdk-cw-fs,pdk-fs" remote="evo" />
+  <project path="packages/providers/DownloadProvider" name="packages_providers_DownloadProvider" groups="pdk-cw-fs,pdk-fs" remote="evo" />
   <project path="packages/providers/MediaProvider" name="packages_providers_MediaProvider" groups="pdk-cw-fs,pdk-fs" remote="evo" />
   <project path="packages/providers/TelephonyProvider" name="packages_providers_TelephonyProvider" groups="pdk-cw-fs,pdk-fs" remote="evo" />
   <project path="packages/resources/apps" name="crdroidandroid/android_packages_resources_apps" revision="17.0" remote="github-non-los" />
+  <project path="packages/screensavers/PhotoTable" name="packages_screensavers_PhotoTable" groups="pdk-fs" remote="evo" />
+  <project path="packages/services/Car" name="packages_services_Car" groups="pdk-cw-fs,pdk-fs" remote="evo" />
+  <project path="packages/services/DeviceAsWebcam" name="packages_services_DeviceAsWebcam" groups="pdk-cw-fs,pdk-fs" remote="evo" />
+  <project path="packages/services/Mms" name="packages_services_Mms" groups="pdk-cw-fs,pdk-fs" remote="evo" />
   <project path="packages/services/OmniJaws" name="packages_services_OmniJaws" remote="evo" />
   <project path="packages/services/Telecomm" name="packages_services_Telecomm" groups="pdk-cw-fs,pdk-fs" remote="evo" />
   <project path="packages/services/Telephony" name="packages_services_Telephony" groups="pdk-cw-fs,pdk-fs" remote="evo" />
+  <project path="packages/wallpapers/LivePicker" name="packages_wallpapers_LivePicker" groups="pdk-fs" remote="evo" />
 
   <!-- Sepolicy -->
   <project path="device/lineage/sepolicy" name="device_evolution_sepolicy" remote="evo" />
@@ -141,16 +195,23 @@
 
   <!-- System -->
   <project path="system/bpf" name="system_bpf" groups="pdk" remote="evo" />
+  <project path="system/ca-certificates" name="system_ca-certificates" groups="pdk" remote="evo" />
+  <project path="system/chre" name="system_chre" groups="pdk" remote="evo" />
   <project path="system/core" name="system_core" groups="pdk" remote="evo" />
+  <project path="system/extras" name="system_extras" groups="pdk" remote="evo" />
   <project path="system/fs/fs_mgr" name="system_fs_fs_mgr" groups="pdk" remote="evo" />
   <project path="system/libhwbinder" name="system_libhwbinder" groups="pdk" remote="evo" />
+  <project path="system/libziparchive" name="system_libziparchive" groups="pdk" remote="evo" />
+  <project path="system/logging" name="system_logging" groups="pdk" remote="evo" />
   <project path="system/media" name="system_media" groups="pdk" remote="evo" />
+  <project path="system/memory/libdmabufheap" name="system_memory_libdmabufheap" groups="pdk" remote="evo" />
   <project path="system/memory/libmeminfo" name="system_memory_libmeminfo" groups="pdk" remote="evo" />
   <project path="system/netd" name="system_netd" groups="pdk" remote="evo" />
   <project path="system/security" name="system_security" groups="pdk" remote="evo" />
   <project path="system/sepolicy" name="system_sepolicy" groups="pdk" remote="evo" />
   <project path="system/update_engine" name="system_update_engine" groups="pdk" remote="evo" />
   <project path="system/vold" name="system_vold" groups="pdk" remote="evo" />
+  <project path="system/zygote" name="system_zygote" groups="pdk" remote="evo" />
 
   <!-- Vendor -->
   <project path="vendor/extras" name="vendor_extras" remote="evo" />
