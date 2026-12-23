@@ -116,6 +116,8 @@
   <project path="hardware/qcom-caf/sm8150/display" name="hardware_qcom_display" groups="qcom" remote="evo" revision="cnb-caf-sm8150" />
   <project path="hardware/qcom-caf/sm8450-6.6/audio/pal" name="vendor_qcom_opensource_arpal-lx" groups="qcom,waipio-6.6-vendor" remote="evo" revision="cnb-q2-caf-sm8450-6.6" />
   <project path="hardware/qcom-caf/sm8450-6.6/audio/primary-hal" name="hardware_qcom_audio-ar" groups="qcom,waipio-6.6-vendor" remote="evo" revision="cnb-q2-caf-sm8450-6.6" />
+  <project path="hardware/qcom-caf/sm8450-6.6/data-ipa-cfg-mgr" name="vendor_qcom_opensource_data-ipa-cfg-mgr" groups="qcom,waipio-6.6-vendor" remote="evo" revision="cnb-q2-caf-sm8450-6.6" />
+  <project path="hardware/qcom-caf/sm8450-6.6/display/core" name="vendor_qcom_opensource_display-core" groups="qcom" remote="evo" revision="cnb-q2-caf-sm8450-6.6" />
   <project path="hardware/qcom-caf/sm8450-6.6/display/hal" name="hardware_qcom_display" groups="qcom" remote="evo" revision="cnb-q2-caf-sm8450-6.6" />
   <project path="hardware/qcom-caf/thermal" name="hardware_qcom_thermal" groups="qcom,kaanapali-vendor" remote="evo" />
   <project path="hardware/st/nfc" name="hardware_st_nfc" groups="pdk" remote="evo" />
@@ -221,6 +223,7 @@
   <project path="vendor/google/libraries" name="vendor_google_libraries" remote="atelier" />
   <project path="vendor/lineage" name="vendor_evolution" remote="evo" />
   <project path="vendor/pixel-style" name="vendor_pixel-style" remote="evo" />
+  <project path="vendor/qcom/opensource/vibrator" name="vendor_qcom_opensource_vibrator" groups="qcom,kaanapali-vendor" remote="evo" />
   <project path="vendor/themes" name="vendor_themes" remote="evo" />
   <project path="vendor/unbundled_google/libraries" name="vendor_unbundled_google_libraries" remote="atelier" />
   <project path="vendor/unbundled_google/libs/AndroidNextEffects" name="vendor_unbundled_google_libs_AndroidNextEffects" remote="atelier" />
