@@ -135,7 +135,7 @@
   <project path="lineage-sdk" name="lineage-sdk" remote="evo" />
 
   <!-- Packages -->
-  <project path="packages/apps/BtHelper" name="TheParasiteProject/packages_apps_BtHelper" revision="main" remote="github-non-los" />
+  <project path="packages/apps/BtHelper" name="packages_apps_BtHelper" remote="evo" />
   <project path="packages/apps/Car/Settings" name="packages_apps_Car_Settings" groups="pdk-fs,pdk-cw-tvc" remote="evo" />
   <project path="packages/apps/Car/SystemUI" name="packages_apps_Car_SystemUI" groups="pdk-fs,pdk-cw-tvc" remote="evo" />
   <project path="packages/apps/CellBroadcastReceiver" name="packages_apps_CellBroadcastReceiver" groups="pdk-cw-fs,pdk-fs" remote="evo" />
